@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>El Peque SPORTS</title>
+    <meta name="description" content="El Peque SPORTS — Tienda de tenis Air Jordan y calzado premium en Santo Domingo, República Dominicana. 100% originales." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="El Peque SPORTS | Tenis Premium RD" />
+    <meta property="og:description" content="Air Jordan, Nike, Adidas y más. 100% originales en Santo Domingo 🇩🇴" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="public/logo-elpeque.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="El Peque SPORTS | Tenis Premium RD" />
+    <meta name="twitter:description" content="Air Jordan, Nike, Adidas y más. 100% originales en Santo Domingo 🇩🇴" />
+    <link rel="icon" type="image/png" href="public/logo-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!-- ── NAVBAR ─────────────────────────────────────── -->
+    <header class="navbar">
+      <div class="nav-inner">
+        <div class="nav-logo" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+          <div class="nav-logo-pill">
+            <img src="public/logo-elpeque.png" alt="El Peque SPORTS" class="nav-logo-img" />
+          </div>
+          <div class="logo-city-only">Santo Domingo · RD 🇩🇴</div>
+        </div>
+
+        <nav class="nav-links">
+          <a href="jordan.html" class="nav-link">Air Jordan</a>
+          <a href="nike.html" class="nav-link">Nike</a>
+          <a href="adidas.html" class="nav-link">Adidas</a>
+          <a href="puma.html" class="nav-link">Puma</a>
+          <a href="nb.html" class="nav-link">New Balance</a>
+          <a href="#marcas" class="nav-link">Marcas</a>
+        </nav>
+
+        <div class="nav-right">
+          <div class="search-wrap">
+            <svg class="search-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <input class="search-input" placeholder="Buscar tenis..." />
+          </div>
+          <a href="https://wa.me/18296958885?text=Hola! Me interesa ver el catálogo de El Peque SPORTS" target="_blank" rel="noreferrer" class="cart-trigger">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+              <line x1="3" x2="21" y1="6" y2="6"></line>
+              <path d="m16 10-4 4-4-4"></path>
+            </svg> Carrito
+          </a>
+          <button class="hamburger" onclick="toggleMenu()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" x2="21" y1="6" y2="6"></line>
+              <line x1="3" x2="21" y1="12" y2="12"></line>
+              <line x1="3" x2="21" y1="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ── HERO CAROUSEL ──────────────────────────────── -->
+    <section class="carousel" style="--accent: #E31837">
+      <div class="carousel-bg"></div>
+      <div class="carousel-inner">
+        <div class="carousel-left">
+          <span class="carousel-eyebrow">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg> Colección Limitada
+          </span>
+          <h1 class="carousel-h1">
+            <span>Jordan 1<br /></span>
+            <span class="ch1-accent">Chicago</span>
+          </h1>
+          <p class="carousel-sub">El clásico que nunca muere. Retro High OG en colorway Chicago, el más buscado de RD.</p>
+          <div class="carousel-price-row">
+            <span class="carousel-badge">LIMITADO</span>
+            <span class="carousel-price">RD$18,500</span>
+          </div>
+          <div class="carousel-btns">
+            <a href="https://wa.me/18296958885?text=Hola! Me interesa el Jordan 1 Chicago - RD$18,500" target="_blank" rel="noreferrer" class="btn-street">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                <line x1="3" x2="21" y1="6" y2="6"></line>
+                <path d="m16 10-4 4-4-4"></path>
+              </svg> Agregar al Carrito
+            </a>
+            <a href="#catalog" class="btn-outline-street">
+              Ver Colección <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="carousel-right">
+          <div class="carousel-img-wrap">
+            <div class="carousel-img-glow"></div>
+            <img src="public/shoes/jordan1-chicago.png" alt="Jordan 1 Chicago" class="carousel-img" />
+          </div>
+          <div class="carousel-counter">
+            <span class="cc-current">01</span>
+            <span class="cc-sep"></span>
+            <span class="cc-total">05</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TRUST BAR ──────────────────────────────────── -->
+    <div class="trust-bar">
+      <div class="trust-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M10 17.5V14l2-2 2 2v3.5"></path>
+          <path d="M3 12h18l-3 3-3-1-3 1-3-1-3 3Z"></path>
+        </svg>
+        <span>Envío gratis +RD$10K</span>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+        </svg>
+        <span>100% Originales</span>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+          <path d="M21 3v5h-5"></path>
+          <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+          <path d="M8 16H3v5"></path>
+        </svg>
+        <span>Cambios sin costo</span>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+        <span>WhatsApp 24/7</span>
+      </div>
+    </div>
+
+    <!-- ── TICKER ─────────────────────────────────────── -->
+    <div class="ticker">
+      <div class="ticker-track">
+        <span class="ticker-item">Air Jordan<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Nike Air Force 1<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Yeezy 350<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Dunk Low Panda<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">NB 550<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Puma Suede<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Ultraboost<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Air Max 90<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Jordan 11<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Blazer Mid 77<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <!-- Repeat for animation -->
+        <span class="ticker-item">Air Jordan<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Nike Air Force 1<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Yeezy 350<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Dunk Low Panda<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">NB 550<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Puma Suede<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Ultraboost<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Air Max 90<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Jordan 11<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+        <span class="ticker-item">Blazer Mid 77<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg></span>
+      </div>
+    </div>
+
+    <!-- ── STATS STRIP ────────────────────────────────── -->
+    <div class="stats-strip">
+      <div class="stats-inner">
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+              <line x1="3" x2="21" y1="6" y2="6"></line>
+              <path d="m16 10-4 4-4-4"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="stat-n">20+</div>
+            <div class="stat-l">Modelos disponibles</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
+              <line x1="12" x2="12" y1="22" y2="15.5"></line>
+              <polyline points="22,8.5 12,15.5 2,8.5"></polyline>
+              <polyline points="2,15.5 12,22 22,15.5"></polyline>
+              <line x1="12" x2="12" y1="2" y2="8.5"></line>
+            </svg>
+          </div>
+          <div>
+            <div class="stat-n">5</div>
+            <div class="stat-l">Marcas premium</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="stat-n">100%</div>
+            <div class="stat-l">Productos originales</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="stat-n">24/7</div>
+            <div class="stat-l">Atención al cliente</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── FEATURED JORDAN ────────────────────────────── -->
+    <section class="section" id="jordan">
+      <div class="section-hd">
+        <div>
+          <p class="section-eye">Colección Exclusiva</p>
+          <h2 class="section-h2">Air <span>Jordan</span></h2>
+        </div>
+        <a href="#catalog" class="see-all">
+          Ver todos <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m9 18 6-6-6-6"></path>
+          </svg>
+        </a>
+      </div>
+
+      <div class="featured-row">
+        <div class="feat-card animate-up">
+          <div class="feat-img-wrap">
+            <img src="public/shoes/jordan1-chicago.png" alt="Air Jordan Jordan 1 Retro High OG" class="feat-img" loading="lazy" />
+            <span class="feat-badge badge-limited">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 12 2 2 4-4"></path>
+                <path d="M21 12c-1 0-3-1-3-3s2-3 3-3 3 1 3 3-2 3-3 3"></path>
+                <path d="M3 12c1 0 3-1 3-3s-2-3-3-3-3 1-3 3 2 3 3 3"></path>
+              </svg> Limitado
+            </span>
+          </div>
+          <div class="feat-info">
+            <div class="feat-brand">Air Jordan</div>
+            <div class="feat-name">Jordan 1 Retro High OG</div>
+            <div class="feat-color">Chicago</div>
+            <div class="feat-foot">
+              <div>
+                <div class="feat-old">RD$22,000</div>
+                <div class="feat-price">RD$18,500</div>
+              </div>
+              <a href="https://wa.me/18296958885?text=Hola! Me interesa el Jordan 1 Retro High OG Chicago - RD$18,500" target="_blank" rel="noreferrer" class="feat-add">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                  <line x1="3" x2="21" y1="6" y2="6"></line>
+                  <path d="m16 10-4 4-4-4"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="feat-card animate-up">
+          <div class="feat-img-wrap">
+            <img src="public/shoes/jordan4-blackcat.png" alt="Air Jordan Jordan 4 Retro" class="feat-img" loading="lazy" />
+            <span class="feat-badge badge-hot">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path>
+              </svg> Popular
+            </span>
+          </div>
+          <div class="feat-info">
+            <div class="feat-brand">Air Jordan</div>
+            <div class="feat-name">Jordan 4 Retro</div>
+            <div class="feat-color">Black Cat</div>
+            <div class="feat-foot">
+              <div>
+                <div class="feat-price">RD$16,800</div>
+              </div>
+              <a href="https://wa.me/18296958885?text=Hola! Me interesa el Jordan 4 Retro Black Cat - RD$16,800" target="_blank" rel="noreferrer" class="feat-add">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                  <line x1="3" x2="21" y1="6" y2="6"></line>
+                  <path d="m16 10-4 4-4-4"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="feat-card animate-up">
+          <div class="feat-img-wrap">
+            <img src="public/shoes/jordan11-concord.png" alt="Air Jordan Jordan 11 Retro" class="feat-img" loading="lazy" />
+            <span class="feat-badge badge-new">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 12l2 2 4-4"></path>
+                <path d="M21 12c-1 0-3-1-3-3s2-3 3-3 3 1 3 3-2 3-3 3"></path>
+                <path d="M3 12c1 0 3-1 3-3s-2-3-3-3-3 1-3 3 2 3 3 3"></path>
+              </svg> Nuevo
+            </span>
+          </div>
+          <div class="feat-info">
+            <div class="feat-brand">Air Jordan</div>
+            <div class="feat-name">Jordan 11 Retro</div>
+            <div class="feat-color">Concord</div>
+            <div class="feat-foot">
+              <div>
+                <div class="feat-price">RD$21,000</div>
+              </div>
+              <a href="https://wa.me/18296958885?text=Hola! Me interesa el Jordan 11 Retro Concord - RD$21,000" target="_blank" rel="noreferrer" class="feat-add">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                  <line x1="3" x2="21" y1="6" y2="6"></line>
+                  <path d="m16 10-4 4-4-4"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="feat-card animate-up">
+          <div class="feat-img-wrap">
+            <img src="public/shoes/jordan6-carmine.png" alt="Air Jordan Jordan 6 Retro" class="feat-img" loading="lazy" />
+            <span class="feat-badge badge-sale">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="9" x2="15" y1="9" y2="15"></line>
+                <line x1="15" x2="9" y1="9" y2="15"></line>
+                <circle cx="9.5" cy="9.5" r=".5"></circle>
+                <circle cx="14.5" cy="14.5" r=".5"></circle>
+              </svg> Oferta
+            </span>
+          </div>
+          <div class="feat-info">
+            <div class="feat-brand">Air Jordan</div>
+            <div class="feat-name">Jordan 6 Retro</div>
+            <div class="feat-color">Carmine</div>
+            <div class="feat-foot">
+              <div>
+                <div class="feat-old">RD$17,000</div>
+                <div class="feat-price">RD$15,500</div>
+              </div>
+              <a href="https://wa.me/18296958885?text=Hola! Me interesa el Jordan 6 Retro Carmine - RD$15,500" target="_blank" rel="noreferrer" class="feat-add">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                  <line x1="3" x2="21" y1="6" y2="6"></line>
+                  <path d="m16 10-4 4-4-4"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CATALOG ────────────────────────────────────── -->
+    <section class="section catalog-section" id="catalog">
+      <div class="section-hd">
+        <div>
+          <p class="section-eye">Catálogo Completo</p>
+          <h2 class="section-h2">Todos los <span>Modelos</span></h2>
+        </div>
+        <span class="result-count">20 productos</span>
+      </div>
+
+      <div class="product-grid">
+        <!-- Air Jordan 1 -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/jordan1-chicago.png" alt="Air Jordan Jordan 1" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #E31837">Air Jordan</div>
+            <div class="prod-name">Jordan 1 Retro High OG</div>
+            <div class="prod-color">Chicago</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$18,500</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Jordan 1 Chicago" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Air Jordan 4 -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/jordan4-blackcat.png" alt="Air Jordan Jordan 4" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #E31837">Air Jordan</div>
+            <div class="prod-name">Jordan 4 Retro</div>
+            <div class="prod-color">Black Cat</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$16,800</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Jordan 4 Black Cat" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Air Jordan 11 -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/jordan11-concord.png" alt="Air Jordan Jordan 11" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #E31837">Air Jordan</div>
+            <div class="prod-name">Jordan 11 Retro</div>
+            <div class="prod-color">Concord</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$21,000</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Jordan 11 Concord" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Nike Air Force 1 -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/af1-white.png" alt="Nike Air Force 1" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #FFD600">Nike</div>
+            <div class="prod-name">Air Force 1 '07</div>
+            <div class="prod-color">Triple White</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$9,500</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Air Force 1 White" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Nike Dunk Low -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/dunk-panda.png" alt="Nike Dunk Low" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #FFD600">Nike</div>
+            <div class="prod-name">Dunk Low</div>
+            <div class="prod-color">Panda</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$12,500</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Dunk Low Panda" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Nike Air Max 90 -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/airmax90.png" alt="Nike Air Max 90" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #FFD600">Nike</div>
+            <div class="prod-name">Air Max 90</div>
+            <div class="prod-color">Infrared</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$11,200</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Air Max 90 Infrared" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Adidas Stan Smith -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/af1-white.png" alt="Adidas Stan Smith" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #000">Adidas</div>
+            <div class="prod-name">Stan Smith</div>
+            <div class="prod-color">White</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$8,500</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Stan Smith White" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Adidas Superstar -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/dunk-panda.png" alt="Adidas Superstar" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #000">Adidas</div>
+            <div class="prod-name">Superstar</div>
+            <div class="prod-color">Black</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$9,200</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Superstar Black" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Adidas Ultraboost -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/airmax90.png" alt="Adidas Ultraboost" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #000">Adidas</div>
+            <div class="prod-name">Ultraboost 22</div>
+            <div class="prod-color">Core Black</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$13,500</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Ultraboost 22" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Adidas Yeezy 350 -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/dunk-panda.png" alt="Adidas Yeezy 350" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #000">Adidas</div>
+            <div class="prod-name">Yeezy Boost 350 V2</div>
+            <div class="prod-color">Zebra</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$18,500</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Yeezy 350 Zebra" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Puma Suede -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/af1-white.png" alt="Puma Suede" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #000">Puma</div>
+            <div class="prod-name">Suede Classic</div>
+            <div class="prod-color">Black</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$7,800</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Suede Classic" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Puma RS-X -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/dunk-panda.png" alt="Puma RS-X" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #000">Puma</div>
+            <div class="prod-name">RS-X Toys</div>
+            <div class="prod-color">Multi</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$9,500</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el RS-X Toys" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Puma Cali -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/airmax90.png" alt="Puma Cali" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #000">Puma</div>
+            <div class="prod-name">Cali Star</div>
+            <div class="prod-color">Black</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$8,200</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Cali Star" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- New Balance 574 -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/af1-white.png" alt="New Balance 574" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #000">New Balance</div>
+            <div class="prod-name">574 Classic</div>
+            <div class="prod-color">Grey</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$9,200</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el 574 Classic" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- New Balance 550 -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/dunk-panda.png" alt="New Balance 550" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #000">New Balance</div>
+            <div class="prod-name">550</div>
+            <div class="prod-color">White/Black</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$10,500</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el 550 White/Black" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- New Balance 990 -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/airmax90.png" alt="New Balance 990" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #000">New Balance</div>
+            <div class="prod-name">990 V5</div>
+            <div class="prod-color">Grey</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$15,800</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el 990 V5" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Jordan 3 Retro -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/jordan1-chicago.png" alt="Jordan 3 Retro" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #E31837">Air Jordan</div>
+            <div class="prod-name">Jordan 3 Retro</div>
+            <div class="prod-color">Black Cement</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$17,200</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Jordan 3 Black Cement" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Nike Blazer Mid -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/af1-white.png" alt="Nike Blazer" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #FFD600">Nike</div>
+            <div class="prod-name">Blazer Mid '77</div>
+            <div class="prod-color">Vintage White</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$8,800</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Blazer Mid '77" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Adidas NMD -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/airmax90.png" alt="Adidas NMD" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #000">Adidas</div>
+            <div class="prod-name">NMD R1</div>
+            <div class="prod-color">Primeknit</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$11,800</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el NMD R1" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Puma Future Rider -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/dunk-panda.png" alt="Puma Future Rider" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #000">Puma</div>
+            <div class="prod-name">Future Rider Play</div>
+            <div class="prod-color">White</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$8,900</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Future Rider Play" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+        <!-- Nike Air Max 270 -->
+        <article class="prod-card animate-up">
+          <div class="prod-img-wrap"><img src="public/shoes/airmax90.png" alt="Nike Air Max 270" class="prod-img" loading="lazy" /></div>
+          <div class="prod-body">
+            <div class="prod-brand" style="color: #FFD600">Nike</div>
+            <div class="prod-name">Air Max 270</div>
+            <div class="prod-color">Total Orange</div>
+            <div class="prod-foot"><div class="prod-prices"><span class="prod-price">RD$10,800</span></div><a href="https://wa.me/18296958885?text=Hola! Me interesa el Air Max 270" target="_blank" rel="noreferrer" class="prod-add"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path></svg></a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ── PROMO BANNER ───────────────────────────────── -->
+    <div class="promo-wrap">
+      <div class="promo-banner">
+        <div class="promo-text">
+          <p class="promo-eye">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M10 17.5V14l2-2 2 2v3.5"></path>
+              <path d="M3 12h18l-3 3-3-1-3 1-3-1-3 3Z"></path>
+            </svg> Oferta especial
+          </p>
+          <h3 class="promo-h">ENVÍO GRATIS<br />TODO EL PAÍS</h3>
+          <p class="promo-p">En compras de RD$10,000 o más. Entregamos en Santo Domingo, Santiago, La Romana, Puerto Plata y todo el país.</p>
+        </div>
+        <div class="promo-right">
+          <img src="public/shoes/dunk-panda.png" alt="Dunk Low" class="promo-shoe" />
+          <a href="#catalog" class="promo-btn">Comprar Ahora</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── BRANDS ─────────────────────────────────────── -->
+    <section class="brands-section" id="marcas">
+      <div class="brands-inner">
+        <div class="section-hd">
+          <div>
+            <p class="section-eye">Nuestros Partners</p>
+            <h2 class="section-h2">Las <span>Marcas</span></h2>
+          </div>
+        </div>
+
+        <div class="brand-grid">
+          <div class="brand-card" onclick="window.location.href='#jordan'">
+            <div class="brand-top">
+              <h3 class="brand-name">Air Jordan</h3>
+              <span class="brand-count">6 modelos</span>
+            </div>
+            <p class="brand-desc">La saga más icónica del baloncesto. Retros exclusivos para RD.</p>
+            <div class="brand-samples">
+              <img src="public/shoes/jordan1-chicago.png" alt="Jordan 1" class="brand-thumb" />
+              <img src="public/shoes/jordan4-blackcat.png" alt="Jordan 4" class="brand-thumb" />
+              <img src="public/shoes/jordan11-concord.png" alt="Jordan 11" class="brand-thumb" />
+            </div>
+            <a href="#jordan" class="brand-link">Ver colección <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m9 18 6-6-6-6"></path>
+            </svg></a>
+          </div>
+          <!-- Add other brands -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ─────────────────────────────────────── -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand-col">
+          <div class="footer-logo-wrap">
+            <img src="public/logo-elpeque.png" alt="El Peque SPORTS" class="footer-logo-img" />
+            <div class="footer-logo-city">Santo Domingo · RD 🇩🇴</div>
+          </div>
+          <p class="footer-about">Especialistas en Air Jordan y calzado deportivo premium. 100% originales con garantía de autenticidad. La tienda de tenis #1 de RD.</p>
+          <div class="footer-socials">
+            <a class="social-ico" href="#" title="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                <path d="m17 7-5 5-5-5"></path>
+              </svg>
+            </a>
+            <a class="social-ico" href="#" title="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a class="social-ico" href="#" title="TikTok">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path>
+              </svg>
+            </a>
+            <a class="social-ico" href="https://wa.me/18296958885" target="_blank" rel="noreferrer" title="WhatsApp">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tienda</h4>
+          <ul>
+            <li><a href="#jordan">Air Jordan</a></li>
+            <li><a href="#nike">Nike</a></li>
+            <li><a href="#adidas">Adidas</a></li>
+            <li><a href="#puma">Puma</a></li>
+            <li><a href="#nb">New Balance</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Ayuda</h4>
+          <ul>
+            <li><a href="#">Guía de tallas</a></li>
+            <li><a href="#">Envíos y entregas</a></li>
+            <li><a href="#">Devoluciones</a></li>
+            <li><a href="#">Autenticidad garantizada</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="#"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg> Santo Domingo, RD</a></li>
+            <li><a href="https://wa.me/18296958885" target="_blank" rel="noreferrer"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg> +1 (829) 695-8885</a></li>
+            <li><a href="https://wa.me/18296958885" target="_blank" rel="noreferrer"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg> WhatsApp 24/7</a></li>
+            <li><a href="#"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg> info@elpequesports.do</a></li>
+            <li><a href="#"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12,6 12,12 16,14"></polyline>
+            </svg> Lun–Sáb 9am–8pm</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 <strong>El Peque SPORTS</strong> · Santo Domingo 🇩🇴</p>
+        <div class="pay-methods">
+          <span class="pay-chip">Visa</span>
+          <span class="pay-chip">Mastercard</span>
+          <span class="pay-chip">Cash</span>
+          <span class="pay-chip">Transfer</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ── WHATSAPP FLOAT ──────────────────────────────── -->
+    <a class="wa-float" href="https://wa.me/18296958885?text=Hola! Me interesa saber más sobre los tenis disponibles en El Peque SPORTS 🔥" target="_blank" rel="noreferrer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg> WhatsApp
+    </a>
+
+    <!-- ── BACK TO TOP ─────────────────────────────────── -->
+    <button class="back-top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="m18 15-6-6-6 6"></path>
+      </svg>
+    </button>
+
+    <script>
+      function toggleMenu() {
+        const nav = document.querySelector('.nav-links');
+        nav.classList.toggle('open');
+      }
+
+      window.addEventListener('scroll', function() {
+        const backTop = document.querySelector('.back-top');
+        if (window.scrollY > 500) {
+          backTop.classList.add('show');
+        } else {
+          backTop.classList.remove('show');
+        }
+      });
+
+      // ── SEARCH FUNCTIONALITY ────────────────────────────
+      const searchInput = document.querySelector('.search-input');
+      
+      function performSearch() {
+        const query = searchInput.value.toLowerCase().trim();
+        const products = document.querySelectorAll('.prod-card');
+        let visibleCount = 0;
+
+        products.forEach(product => {
+          const name = product.querySelector('.prod-name')?.textContent.toLowerCase() || '';
+          const brand = product.querySelector('.prod-brand')?.textContent.toLowerCase() || '';
+          const color = product.querySelector('.prod-color')?.textContent.toLowerCase() || '';
+
+          const matches = name.includes(query) || brand.includes(query) || color.includes(query);
+          
+          if (query === '' || matches) {
+            product.style.display = '';
+            visibleCount++;
+          } else {
+            product.style.display = 'none';
+          }
+        });
+
+        // Update result count
+        const resultCount = document.querySelector('.result-count');
+        if (resultCount) {
+          resultCount.textContent = query === '' ? '20 productos' : `${visibleCount} producto${visibleCount !== 1 ? 's' : ''}`;
+        }
+
+        // Scroll to catalog section
+        if (query !== '') {
+          const catalogSection = document.querySelector('.catalog-section');
+          if (catalogSection) {
+            catalogSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      }
+
+      // Search en tiempo real (mientras escribes)
+      searchInput.addEventListener('input', performSearch);
+
+      // Search al presionar Enter
+      searchInput.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          performSearch();
+        }
+      });
+    </script>
+  </body>
+</html>
